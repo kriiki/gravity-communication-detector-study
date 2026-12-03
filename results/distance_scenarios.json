@@ -1,0 +1,58 @@
+{
+ "0.7 m (as measured)": {
+  "amp": 51.14257349221275,
+  "extra_scatter": 2.73,
+  "n_bits": 175000,
+  "n_info": 100000,
+  "errors": {
+   "thr35": 0,
+   "thr30": 0,
+   "lr": 0,
+   "gb": 0,
+   "ham_hard": 0,
+   "ham_soft": 0
+  }
+ },
+ "1.4 m, no extra scatter": {
+  "amp": 12.785643373053187,
+  "extra_scatter": 0.0,
+  "n_bits": 175000,
+  "n_info": 100000,
+  "errors": {
+   "thr35": 91,
+   "thr30": 96,
+   "lr": 107,
+   "gb": 153,
+   "ham_hard": 1,
+   "ham_soft": 0
+  }
+ },
+ "1.4 m, scatter shrinks with signal": {
+  "amp": 12.785643373053187,
+  "extra_scatter": 0.6825,
+  "n_bits": 175000,
+  "n_info": 100000,
+  "errors": {
+   "thr35": 174,
+   "thr30": 150,
+   "lr": 185,
+   "gb": 166,
+   "ham_hard": 0,
+   "ham_soft": 0
+  }
+ },
+ "1.4 m, scatter stays fixed": {
+  "amp": 12.785643373053187,
+  "extra_scatter": 2.73,
+  "n_bits": 175000,
+  "n_info": 100000,
+  "errors": {
+   "thr35": 4956,
+   "thr30": 4899,
+   "lr": 4889,
+   "gb": 5051,
+   "ham_hard": 687,
+   "ham_soft": 163
+  }
+ }
+}
